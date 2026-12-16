@@ -1,0 +1,6 @@
+{
+  "name": "ClearCount — Virtual Assistant & Data Solutions",
+  "description": "Reliable virtual assistance and data solutions that help businesses stay organized, manage information efficiently, and focus on what matters most.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

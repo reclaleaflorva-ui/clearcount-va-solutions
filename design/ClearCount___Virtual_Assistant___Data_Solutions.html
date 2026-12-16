@@ -1,0 +1,1213 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClearCount | Virtual Assistant &amp; Data Solutions</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="35a62c95f9e76c92===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#062B43',
+        'dark-teal': '#064E5D',
+        'primary-teal': '#00BFC0',
+        'bright-aqua': '#18D5D0',
+        'soft-cyan': '#DDF5F5',
+        'off-white': '#F8FBFC',
+        'pure-white': '#FFFFFF',
+        'body-ink': '#183348',
+        'muted-gray': '#71838E',
+        'light-primary': '#062B43',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#064E5D',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#006A6A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DDF5F5',
+        'light-on-secondary-container': '#064E5D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FBFC',
+        'light-on-background': '#183348',
+        'light-surface': '#F8FBFC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F7F9',
+        'light-surface-container': '#E6F2F4',
+        'light-surface-container-high': '#DDF5F5',
+        'light-on-surface': '#183348',
+        'light-on-surface-variant': '#4A6475',
+        'light-outline': '#71838E',
+        'light-outline-variant': '#CBD8DF',
+        'dark-primary': '#18D5D0',
+        'dark-on-primary': '#062B43',
+        'dark-primary-container': '#064E5D',
+        'dark-on-primary-container': '#DDF5F5',
+        'dark-secondary': '#00BFC0',
+        'dark-on-secondary': '#062B43',
+        'dark-secondary-container': '#0A3F52',
+        'dark-on-secondary-container': '#DDF5F5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#041E2F',
+        'dark-on-background': '#F8FBFC',
+        'dark-surface': '#062B43',
+        'dark-surface-container-lowest': '#041E2F',
+        'dark-surface-container-low': '#09344F',
+        'dark-surface-container': '#0B3D5C',
+        'dark-surface-container-high': '#0F476A',
+        'dark-on-surface': '#F8FBFC',
+        'dark-on-surface-variant': '#B8CFD9',
+        'dark-outline': '#71838E',
+        'dark-outline-variant': '#164A68',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '350ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    [hidden] { display: none !important; }
+    .reveal-item {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 350ms cubic-bezier(0.2, 0, 0, 1), transform 350ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      .reveal-item {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased overflow-x-hidden transition-colors duration-state-change">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest/95 dark:bg-dark-surface/95 transition-colors duration-state-change">
+    <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+      <!-- Brand Logo -->
+      <a href="#home" class="inline-flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-teal rounded-sm">
+        <span class="w-9 h-9 rounded-md bg-deep-navy dark:bg-dark-surface-container-high border border-primary-teal/30 flex items-center justify-center shrink-0">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="16" rx="3" stroke="#18D5D0" stroke-width="2"></rect>
+            <path d="M7 14L10.5 10.5L13.5 13L17 8.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="17" cy="8.5" r="1.5" fill="#18D5D0"></circle>
+          </svg>
+        </span>
+        <span class="flex flex-col leading-none">
+          <span class="font-headline text-title-md text-light-primary dark:text-dark-on-surface" data-design-text-token="title-md">ClearCount</span>
+          <span class="font-label text-label-sm text-light-secondary dark:text-dark-primary" data-design-text-token="label-sm">Organize. Analyze. Grow.</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="#home" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-secondary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+        <a href="#about" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-secondary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">About</a>
+        <a href="#services" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-secondary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Services</a>
+        <a href="#process" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-secondary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Process</a>
+        <a href="#tools" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-secondary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Tools</a>
+        <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-secondary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+      </nav>
+
+      <!-- Right Controls: CTA + Single Round Theme Toggle + Mobile Menu Button -->
+      <div class="flex items-center gap-gutter-sm">
+        <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-xs rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary px-gutter-md py-2 font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-teal transition-opacity duration-state-change">
+          <span data-design-text-token="label-lg">Let&#39;s Talk</span>
+        </a>
+
+        <!-- Single Circular 3-State Theme Toggle (Light -> Dark -> System) -->
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Theme: Light. Click to switch to Dark mode." title="Theme: Light (Click to switch)" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-primary dark:text-dark-primary hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-teal transition-colors duration-state-change">
+          <span id="theme-icon-sun" class="flex items-center justify-center"><i data-lucide="sun" class="w-4 h-4" aria-hidden="true"></i></span>
+          <span id="theme-icon-moon" class="hidden flex items-center justify-center"><i data-lucide="moon" class="w-4 h-4" aria-hidden="true"></i></span>
+          <span id="theme-icon-monitor" class="hidden flex items-center justify-center"><i data-lucide="monitor" class="w-4 h-4" aria-hidden="true"></i></span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-panel" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-primary dark:text-dark-on-surface hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-teal transition-colors duration-state-change">
+          <span id="menu-icon-open" class="flex items-center justify-center"><i data-lucide="menu" class="w-5 h-5" aria-hidden="true"></i></span>
+          <span id="menu-icon-close" class="hidden flex items-center justify-center"><i data-lucide="x" class="w-5 h-5" aria-hidden="true"></i></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div id="mobile-nav-panel" hidden class="lg:hidden border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low px-gutter-md py-gutter-md">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
+        <a href="#home" class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg text-light-primary dark:text-dark-on-surface hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container">Home</a>
+        <a href="#about" class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container">About</a>
+        <a href="#services" class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container">Services</a>
+        <a href="#process" class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container">Process</a>
+        <a href="#tools" class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container">Tools</a>
+        <a href="#contact" class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container">Contact</a>
+        <a href="#contact" class="mobile-nav-link mt-gutter-xs inline-flex items-center justify-center rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary px-gutter-md py-3 font-label text-label-lg">Let&#39;s Talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: HERO -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low dark:from-dark-surface-container-lowest dark:via-dark-surface dark:to-dark-surface-container-low pt-12 pb-16 lg:pt-20 lg:pb-24">
+      <!-- Subtle Abstract Wave & Dot Pattern -->
+      <div class="pointer-events-none absolute inset-x-0 bottom-0 opacity-40 dark:opacity-20" aria-hidden="true">
+        <svg viewBox="0 0 1440 160" fill="none" class="w-full h-auto" preserveAspectRatio="none">
+          <path d="M0 96C240 144 480 32 720 72C960 112 1200 144 1440 64V160H0V96Z" fill="#DDF5F5"></path>
+          <path d="M0 120C320 64 640 152 960 104C1200 68 1340 96 1440 120V160H0V120Z" fill="#00BFC0" fill-opacity="0.16"></path>
+        </svg>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-12 items-center">
+        <!-- Left Column -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg reveal-item">
+          <div class="inline-flex items-center gap-2 self-start rounded-full bg-light-secondary-container dark:bg-dark-secondary-container px-3.5 py-1.5 border border-primary-teal/30">
+            <span class="w-2 h-2 rounded-full bg-primary-teal" aria-hidden="true"></span>
+            <span class="font-label text-label-sm uppercase tracking-wider text-light-on-secondary-container dark:text-dark-on-secondary-container" data-design-text-token="label-sm">VIRTUAL ASSISTANT &amp; DATA SOLUTIONS</span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary dark:text-dark-on-surface text-balance">
+            Organize Your Business. Simplify Your Work. Grow with Confidence.
+          </h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+            Reliable virtual assistance and data solutions that help businesses stay organized, manage information efficiently, and focus on what matters most.
+          </p>
+
+          <!-- CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-md pt-gutter-xs">
+            <a href="#contact" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary px-gutter-lg py-3.5 font-label text-label-lg shadow-sm hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-teal transition-transform duration-state-change active:scale-[0.99]">
+              <span data-design-text-token="label-lg">Let&#39;s Work Together</span>
+              <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+            </a>
+            <a href="#services" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-primary dark:text-dark-on-surface px-gutter-lg py-3.5 font-label text-label-lg hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-teal transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Explore My Services</span>
+            </a>
+          </div>
+
+          <!-- Trust Indicators -->
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <div class="inline-flex items-center gap-2 text-light-on-surface dark:text-dark-on-surface">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-light-secondary dark:text-dark-primary shrink-0" aria-hidden="true"></i>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Detail-Oriented</span>
+            </div>
+            <div class="inline-flex items-center gap-2 text-light-on-surface dark:text-dark-on-surface">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-light-secondary dark:text-dark-primary shrink-0" aria-hidden="true"></i>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Organized &amp; Reliable</span>
+            </div>
+            <div class="inline-flex items-center gap-2 text-light-on-surface dark:text-dark-on-surface">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-light-secondary dark:text-dark-primary shrink-0" aria-hidden="true"></i>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Tech-Savvy</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Virtual Workspace & Organized Dashboard Illustration -->
+        <div class="lg:col-span-6 reveal-item">
+          <div class="relative rounded-xl border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low p-gutter-lg sm:p-gutter-xl shadow-lg">
+            <!-- Subtle Geometric Dot Grid Header -->
+            <div class="flex items-center justify-between pb-gutter-md mb-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-light-outline-variant dark:bg-dark-outline-variant"></span>
+                <span class="w-3 h-3 rounded-full bg-primary-teal/60"></span>
+                <span class="w-3 h-3 rounded-full bg-bright-aqua"></span>
+                <span class="ml-2 font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant">ClearCount Workspace</span>
+              </div>
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container px-2.5 py-1 font-label text-label-sm text-light-on-secondary-container dark:text-dark-on-secondary-container">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                Confidential
+              </span>
+            </div>
+
+            <!-- Main Laptop / Dashboard Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-md">
+              <!-- Organized Data Table Card -->
+              <div class="sm:col-span-7 rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container p-gutter-md">
+                <div class="flex items-center justify-between mb-gutter-sm">
+                  <div class="flex items-center gap-2">
+                    <i data-lucide="table-2" class="w-4 h-4 text-light-secondary dark:text-dark-primary" aria-hidden="true"></i>
+                    <span class="font-title text-title-md text-light-primary dark:text-dark-on-surface">Operations Sheet</span>
+                  </div>
+                  <span class="font-label text-label-sm text-light-secondary dark:text-dark-primary">Structured</span>
+                </div>
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-low px-3 py-2 border border-light-outline-variant/60 dark:border-dark-outline-variant">
+                    <div class="flex items-center gap-2">
+                      <i data-lucide="file-spreadsheet" class="w-4 h-4 text-primary-teal" aria-hidden="true"></i>
+                      <span class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">Client Records</span>
+                    </div>
+                    <span class="font-mono text-label-sm text-light-secondary dark:text-dark-primary">Verified</span>
+                  </div>
+                  <div class="flex items-center justify-between rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-low px-3 py-2 border border-light-outline-variant/60 dark:border-dark-outline-variant">
+                    <div class="flex items-center gap-2">
+                      <i data-lucide="folder-check" class="w-4 h-4 text-primary-teal" aria-hidden="true"></i>
+                      <span class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">Digital Filing</span>
+                    </div>
+                    <span class="font-mono text-label-sm text-light-secondary dark:text-dark-primary">Indexed</span>
+                  </div>
+                  <div class="flex items-center justify-between rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-low px-3 py-2 border border-light-outline-variant/60 dark:border-dark-outline-variant">
+                    <div class="flex items-center gap-2">
+                      <i data-lucide="calendar-check-2" class="w-4 h-4 text-primary-teal" aria-hidden="true"></i>
+                      <span class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">Weekly Schedule</span>
+                    </div>
+                    <span class="font-mono text-label-sm text-light-secondary dark:text-dark-primary">Synced</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating Analytics & Task Checklist Column -->
+              <div class="sm:col-span-5 flex flex-col gap-gutter-md">
+                <!-- Chart-inspired Mini Card -->
+                <div class="rounded-lg bg-deep-navy text-pure-white p-gutter-md shadow-sm">
+                  <div class="flex items-center justify-between mb-gutter-sm">
+                    <span class="font-label text-label-sm text-bright-aqua">Workflow Clarity</span>
+                    <i data-lucide="bar-chart-3" class="w-4 h-4 text-bright-aqua" aria-hidden="true"></i>
+                  </div>
+                  <div class="flex items-end gap-2 h-14 pt-2" aria-hidden="true">
+                    <span class="flex-1 rounded-sm bg-dark-teal h-6"></span>
+                    <span class="flex-1 rounded-sm bg-primary-teal/70 h-9"></span>
+                    <span class="flex-1 rounded-sm bg-primary-teal h-11"></span>
+                    <span class="flex-1 rounded-sm bg-bright-aqua h-14"></span>
+                  </div>
+                </div>
+
+                <!-- Task Checklist Card -->
+                <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container p-gutter-md">
+                  <div class="flex items-center gap-2 mb-gutter-sm">
+                    <i data-lucide="list-checks" class="w-4 h-4 text-light-secondary dark:text-dark-primary" aria-hidden="true"></i>
+                    <span class="font-label text-label-lg text-light-primary dark:text-dark-on-surface">Daily Checklist</span>
+                  </div>
+                  <ul class="space-y-2 font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <li class="flex items-center gap-2">
+                      <i data-lucide="check" class="w-3.5 h-3.5 text-primary-teal shrink-0" aria-hidden="true"></i>
+                      <span>Inbox triage &amp; replies</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <i data-lucide="check" class="w-3.5 h-3.5 text-primary-teal shrink-0" aria-hidden="true"></i>
+                      <span>Spreadsheet cleanup</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <i data-lucide="check" class="w-3.5 h-3.5 text-primary-teal shrink-0" aria-hidden="true"></i>
+                      <span>Document naming</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT -->
+    <section id="about" class="py-16 lg:py-24 bg-light-surface-container-lowest dark:bg-dark-surface border-t border-light-outline-variant/60 dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md reveal-item">
+            <span class="inline-flex items-center gap-2 self-start rounded-full bg-light-secondary-container dark:bg-dark-secondary-container px-3 py-1 font-label text-label-sm text-light-on-secondary-container dark:text-dark-on-secondary-container" data-design-text-token="label-sm">
+              Your Trusted VA Partner.
+            </span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+              Your Reliable Partner Behind the Scenes
+            </h2>
+            <p class="font-title text-title-md text-light-secondary dark:text-dark-primary text-pretty" data-design-text-token="title-md">
+              Hi! I&#39;m your Virtual Assistant, here to help bring structure, clarity, and efficiency to your everyday business operations.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              ClearCount was built around a simple idea: businesses work better when their administrative tasks, documents, and data are organized. I provide dependable virtual assistance and data support so you can spend less time managing the details and more time growing your business.
+            </p>
+          </div>
+
+          <!-- Three Personal Brand Qualities -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-gutter-md items-stretch reveal-item">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low p-gutter-lg flex flex-col gap-gutter-md hover:-translate-y-0.5 transition-transform duration-state-change">
+              <div class="w-11 h-11 rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-primary flex items-center justify-center">
+                <i data-lucide="target" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-title text-title-lg text-light-primary dark:text-dark-on-surface" data-design-text-token="title-lg">Detail-Oriented</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                I value accuracy, consistency, and attention to the little things.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low p-gutter-lg flex flex-col gap-gutter-md hover:-translate-y-0.5 transition-transform duration-state-change">
+              <div class="w-11 h-11 rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-primary flex items-center justify-center">
+                <i data-lucide="layers" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-title text-title-lg text-light-primary dark:text-dark-on-surface" data-design-text-token="title-lg">Organized</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                I help create structure in daily tasks, documents, and business processes.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low p-gutter-lg flex flex-col gap-gutter-md hover:-translate-y-0.5 transition-transform duration-state-change">
+              <div class="w-11 h-11 rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-primary flex items-center justify-center">
+                <i data-lucide="sparkles" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-title text-title-lg text-light-primary dark:text-dark-on-surface" data-design-text-token="title-lg">Growth-Minded</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                I embrace technology, continuous learning, and smarter ways of working.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SERVICES -->
+    <section id="services" class="py-16 lg:py-24 bg-light-surface dark:bg-dark-surface-container-lowest border-t border-light-outline-variant/60 dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+        <div class="max-w-2xl mb-12 reveal-item">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary dark:text-dark-on-surface mb-gutter-sm text-balance" data-design-text-token="headline-lg">
+            Reliable Support for Your Business
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Practical virtual assistance designed to simplify your workload and keep your operations organized.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Service 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="reveal-item h-full rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low p-gutter-lg shadow-sm flex flex-col gap-gutter-md hover:-translate-y-1 hover:border-primary-teal transition-transform duration-state-change">
+            <div class="w-12 h-12 rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-primary flex items-center justify-center">
+              <i data-lucide="database" class="w-6 h-6" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="font-title text-title-lg text-light-primary dark:text-dark-on-surface mb-gutter-xs" data-design-text-token="title-lg">Data Management &amp; Analysis</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Clean, accurate records and structured spreadsheets ready for decision-making.
+              </p>
+            </div>
+            <ul class="mt-auto space-y-2 pt-gutter-sm border-t border-light-outline-variant/60 dark:border-dark-outline-variant font-body text-body-sm text-light-on-surface dark:text-dark-on-surface-variant">
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>Data entry and organization</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>Spreadsheet management</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>Data cleaning and formatting</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>Basic data analysis and reporting</span></li>
+            </ul>
+          </article>
+
+          <!-- Service 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="reveal-item h-full rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low p-gutter-lg shadow-sm flex flex-col gap-gutter-md hover:-translate-y-1 hover:border-primary-teal transition-transform duration-state-change">
+            <div class="w-12 h-12 rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-primary flex items-center justify-center">
+              <i data-lucide="calendar-clock" class="w-6 h-6" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="font-title text-title-lg text-light-primary dark:text-dark-on-surface mb-gutter-xs" data-design-text-token="title-lg">Administrative Support</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Dependable day-to-day coordination that keeps your schedule and inbox under control.
+              </p>
+            </div>
+            <ul class="mt-auto space-y-2 pt-gutter-sm border-t border-light-outline-variant/60 dark:border-dark-outline-variant font-body text-body-sm text-light-on-surface dark:text-dark-on-surface-variant">
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>Email and calendar management</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>Scheduling and coordination</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>Task organization</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>General administrative assistance</span></li>
+            </ul>
+          </article>
+
+          <!-- Service 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="reveal-item h-full rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low p-gutter-lg shadow-sm flex flex-col gap-gutter-md hover:-translate-y-1 hover:border-primary-teal transition-transform duration-state-change">
+            <div class="w-12 h-12 rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-primary flex items-center justify-center">
+              <i data-lucide="folder-kanban" class="w-6 h-6" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="font-title text-title-lg text-light-primary dark:text-dark-on-surface mb-gutter-xs" data-design-text-token="title-lg">Document Handling</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Logical folder structures and consistent digital files you can find in seconds.
+              </p>
+            </div>
+            <ul class="mt-auto space-y-2 pt-gutter-sm border-t border-light-outline-variant/60 dark:border-dark-outline-variant font-body text-body-sm text-light-on-surface dark:text-dark-on-surface-variant">
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>Document organization</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>File management</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>Data encoding</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>Digital documentation support</span></li>
+            </ul>
+          </article>
+
+          <!-- Service 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="reveal-item h-full rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low p-gutter-lg shadow-sm flex flex-col gap-gutter-md hover:-translate-y-1 hover:border-primary-teal transition-transform duration-state-change">
+            <div class="w-12 h-12 rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-primary flex items-center justify-center">
+              <i data-lucide="search-check" class="w-6 h-6" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="font-title text-title-lg text-light-primary dark:text-dark-on-surface mb-gutter-xs" data-design-text-token="title-lg">Other Virtual Assistant Tasks</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Flexible, detail-focused support tailored to your recurring business needs.
+              </p>
+            </div>
+            <ul class="mt-auto space-y-2 pt-gutter-sm border-t border-light-outline-variant/60 dark:border-dark-outline-variant font-body text-body-sm text-light-on-surface dark:text-dark-on-surface-variant">
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>Online research</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>Information gathering</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>Repetitive task assistance</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-primary-teal mt-0.5 shrink-0" aria-hidden="true"></i><span>Other administrative support based on client requirements</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: WORK PROCESS TIMELINE -->
+    <section id="process" class="py-16 lg:py-24 bg-light-surface-container-lowest dark:bg-dark-surface border-t border-light-outline-variant/60 dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+        <div class="max-w-2xl mb-12 reveal-item">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+            Simple Process. Organized Results.
+          </h2>
+        </div>
+
+        <!-- Horizontal on Desktop (lg:grid-cols-4), Vertical on Mobile -->
+        <div class="relative grid grid-cols-1 lg:grid-cols-4 gap-gutter-lg">
+          <!-- Desktop Horizontal Progress Line -->
+          <div class="hidden lg:block absolute top-6 left-10 right-10 h-0.5 bg-light-outline-variant dark:bg-dark-outline-variant" aria-hidden="true">
+            <div class="h-full w-full bg-gradient-to-r from-primary-teal via-bright-aqua to-dark-teal opacity-70"></div>
+          </div>
+
+          <!-- Step 01 -->
+          <div class="reveal-item relative flex lg:flex-col gap-gutter-md lg:gap-gutter-md">
+            <div class="flex flex-col items-center lg:items-start shrink-0">
+              <span class="relative z-10 w-12 h-12 rounded-full bg-deep-navy dark:bg-dark-primary text-pure-white dark:text-dark-on-primary font-mono text-mono-md flex items-center justify-center ring-4 ring-light-surface-container-lowest dark:ring-dark-surface">01</span>
+              <div class="lg:hidden w-0.5 flex-1 bg-primary-teal/40 my-2" aria-hidden="true"></div>
+            </div>
+            <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low p-gutter-lg flex-1">
+              <h3 class="font-title text-title-lg text-light-primary dark:text-dark-on-surface mb-gutter-xs" data-design-text-token="title-lg">Discover</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Understand the client&#39;s needs, priorities, and business requirements.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 02 -->
+          <div class="reveal-item relative flex lg:flex-col gap-gutter-md lg:gap-gutter-md">
+            <div class="flex flex-col items-center lg:items-start shrink-0">
+              <span class="relative z-10 w-12 h-12 rounded-full bg-deep-navy dark:bg-dark-primary text-pure-white dark:text-dark-on-primary font-mono text-mono-md flex items-center justify-center ring-4 ring-light-surface-container-lowest dark:ring-dark-surface">02</span>
+              <div class="lg:hidden w-0.5 flex-1 bg-primary-teal/40 my-2" aria-hidden="true"></div>
+            </div>
+            <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low p-gutter-lg flex-1">
+              <h3 class="font-title text-title-lg text-light-primary dark:text-dark-on-surface mb-gutter-xs" data-design-text-token="title-lg">Organize</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Identify tasks, structure information, and establish a clear workflow.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 03 -->
+          <div class="reveal-item relative flex lg:flex-col gap-gutter-md lg:gap-gutter-md">
+            <div class="flex flex-col items-center lg:items-start shrink-0">
+              <span class="relative z-10 w-12 h-12 rounded-full bg-deep-navy dark:bg-dark-primary text-pure-white dark:text-dark-on-primary font-mono text-mono-md flex items-center justify-center ring-4 ring-light-surface-container-lowest dark:ring-dark-surface">03</span>
+              <div class="lg:hidden w-0.5 flex-1 bg-primary-teal/40 my-2" aria-hidden="true"></div>
+            </div>
+            <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low p-gutter-lg flex-1">
+              <h3 class="font-title text-title-lg text-light-primary dark:text-dark-on-surface mb-gutter-xs" data-design-text-token="title-lg">Execute</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Complete assigned tasks with accuracy, consistency, and attention to detail.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 04 -->
+          <div class="reveal-item relative flex lg:flex-col gap-gutter-md lg:gap-gutter-md">
+            <div class="flex flex-col items-center lg:items-start shrink-0">
+              <span class="relative z-10 w-12 h-12 rounded-full bg-primary-teal text-deep-navy font-mono text-mono-md flex items-center justify-center ring-4 ring-light-surface-container-lowest dark:ring-dark-surface">04</span>
+            </div>
+            <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low p-gutter-lg flex-1">
+              <h3 class="font-title text-title-lg text-light-primary dark:text-dark-on-surface mb-gutter-xs" data-design-text-token="title-lg">Improve</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Review completed work, maintain organization, and identify opportunities for better processes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: TOOLCHAIN -->
+    <section id="tools" class="py-16 lg:py-24 bg-light-surface dark:bg-dark-surface-container-lowest border-t border-light-outline-variant/60 dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+        <div class="max-w-2xl mb-12 reveal-item">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary dark:text-dark-on-surface mb-gutter-sm text-balance" data-design-text-token="headline-lg">
+            Technology That Keeps Work Moving
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Using practical digital tools to organize information, collaborate efficiently, and simplify everyday workflows.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Category 1 -->
+          <div class="reveal-item rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-2 text-light-secondary dark:text-dark-primary">
+              <i data-lucide="briefcase" class="w-5 h-5" aria-hidden="true"></i>
+              <h3 class="font-title text-title-md text-light-primary dark:text-dark-on-surface" data-design-text-token="title-md">Productivity &amp; Collaboration</h3>
+            </div>
+            <ul class="space-y-2.5 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface-variant">
+              <li class="flex items-center gap-2.5 rounded-sm bg-light-surface dark:bg-dark-surface-container px-3 py-2"><i data-lucide="layout-grid" class="w-4 h-4 text-primary-teal shrink-0" aria-hidden="true"></i><span>Google Workspace</span></li>
+              <li class="flex items-center gap-2.5 rounded-sm bg-light-surface dark:bg-dark-surface-container px-3 py-2"><i data-lucide="file-text" class="w-4 h-4 text-primary-teal shrink-0" aria-hidden="true"></i><span>Microsoft Office</span></li>
+              <li class="flex items-center gap-2.5 rounded-sm bg-light-surface dark:bg-dark-surface-container px-3 py-2"><i data-lucide="hard-drive" class="w-4 h-4 text-primary-teal shrink-0" aria-hidden="true"></i><span>Google Drive</span></li>
+              <li class="flex items-center gap-2.5 rounded-sm bg-light-surface dark:bg-dark-surface-container px-3 py-2"><i data-lucide="users" class="w-4 h-4 text-primary-teal shrink-0" aria-hidden="true"></i><span>Microsoft Teams</span></li>
+            </ul>
+          </div>
+
+          <!-- Category 2 -->
+          <div class="reveal-item rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-2 text-light-secondary dark:text-dark-primary">
+              <i data-lucide="sheet" class="w-5 h-5" aria-hidden="true"></i>
+              <h3 class="font-title text-title-md text-light-primary dark:text-dark-on-surface" data-design-text-token="title-md">Data &amp; Organization</h3>
+            </div>
+            <ul class="space-y-2.5 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface-variant">
+              <li class="flex items-center gap-2.5 rounded-sm bg-light-surface dark:bg-dark-surface-container px-3 py-2"><i data-lucide="table" class="w-4 h-4 text-primary-teal shrink-0" aria-hidden="true"></i><span>Google Sheets</span></li>
+              <li class="flex items-center gap-2.5 rounded-sm bg-light-surface dark:bg-dark-surface-container px-3 py-2"><i data-lucide="file-spreadsheet" class="w-4 h-4 text-primary-teal shrink-0" aria-hidden="true"></i><span>Microsoft Excel</span></li>
+              <li class="flex items-center gap-2.5 rounded-sm bg-light-surface dark:bg-dark-surface-container px-3 py-2"><i data-lucide="folder-tree" class="w-4 h-4 text-primary-teal shrink-0" aria-hidden="true"></i><span>Data organization tools</span></li>
+            </ul>
+          </div>
+
+          <!-- Category 3 -->
+          <div class="reveal-item rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-2 text-light-secondary dark:text-dark-primary">
+              <i data-lucide="message-square" class="w-5 h-5" aria-hidden="true"></i>
+              <h3 class="font-title text-title-md text-light-primary dark:text-dark-on-surface" data-design-text-token="title-md">Communication</h3>
+            </div>
+            <ul class="space-y-2.5 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface-variant">
+              <li class="flex items-center gap-2.5 rounded-sm bg-light-surface dark:bg-dark-surface-container px-3 py-2"><i data-lucide="mail" class="w-4 h-4 text-primary-teal shrink-0" aria-hidden="true"></i><span>Gmail</span></li>
+              <li class="flex items-center gap-2.5 rounded-sm bg-light-surface dark:bg-dark-surface-container px-3 py-2"><i data-lucide="video" class="w-4 h-4 text-primary-teal shrink-0" aria-hidden="true"></i><span>Zoom</span></li>
+              <li class="flex items-center gap-2.5 rounded-sm bg-light-surface dark:bg-dark-surface-container px-3 py-2"><i data-lucide="phone-call" class="w-4 h-4 text-primary-teal shrink-0" aria-hidden="true"></i><span>Google Meet</span></li>
+            </ul>
+          </div>
+
+          <!-- Category 4 -->
+          <div class="reveal-item rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-2 text-light-secondary dark:text-dark-primary">
+              <i data-lucide="kanban" class="w-5 h-5" aria-hidden="true"></i>
+              <h3 class="font-title text-title-md text-light-primary dark:text-dark-on-surface" data-design-text-token="title-md">Project Management</h3>
+            </div>
+            <ul class="space-y-2.5 font-body text-body-sm text-light-on-surface dark:text-dark-on-surface-variant">
+              <li class="flex items-center gap-2.5 rounded-sm bg-light-surface dark:bg-dark-surface-container px-3 py-2"><i data-lucide="columns-3" class="w-4 h-4 text-primary-teal shrink-0" aria-hidden="true"></i><span>Trello</span></li>
+              <li class="flex items-center gap-2.5 rounded-sm bg-light-surface dark:bg-dark-surface-container px-3 py-2"><i data-lucide="notebook-pen" class="w-4 h-4 text-primary-teal shrink-0" aria-hidden="true"></i><span>Notion</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: KEY BENEFITS -->
+    <section id="benefits" class="py-16 lg:py-24 bg-light-surface-container-lowest dark:bg-dark-surface border-t border-light-outline-variant/60 dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+        <div class="max-w-2xl mb-12 reveal-item">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+            Work Smarter, Not Harder
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="reveal-item h-full rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="w-11 h-11 rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-primary flex items-center justify-center">
+                <i data-lucide="clock" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-title text-title-lg text-light-primary dark:text-dark-on-surface" data-design-text-token="title-lg">Save Time &amp; Increase Productivity</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Delegate repetitive administrative tasks and reclaim time for important business priorities.
+              </p>
+            </div>
+            <div class="pt-gutter-sm flex items-center gap-2" aria-hidden="true">
+              <span class="h-1.5 flex-1 rounded-full bg-primary-teal/30"></span>
+              <span class="h-1.5 w-16 rounded-full bg-primary-teal"></span>
+            </div>
+          </article>
+
+          <article class="reveal-item h-full rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="w-11 h-11 rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-primary flex items-center justify-center">
+                <i data-lucide="folder-check" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-title text-title-lg text-light-primary dark:text-dark-on-surface" data-design-text-token="title-lg">Get Organized</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Maintain structured documents, accurate records, and organized workflows.
+              </p>
+            </div>
+            <div class="pt-gutter-sm flex items-center gap-2" aria-hidden="true">
+              <span class="h-1.5 w-12 rounded-full bg-primary-teal"></span>
+              <span class="h-1.5 flex-1 rounded-full bg-primary-teal/30"></span>
+            </div>
+          </article>
+
+          <article class="reveal-item h-full rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="w-11 h-11 rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-primary flex items-center justify-center">
+                <i data-lucide="trending-up" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-title text-title-lg text-light-primary dark:text-dark-on-surface" data-design-text-token="title-lg">Focus on What Matters Most</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Get dependable support behind the scenes while concentrating on business growth.
+              </p>
+            </div>
+            <div class="pt-gutter-sm flex items-center gap-2" aria-hidden="true">
+              <span class="h-1.5 flex-1 rounded-full bg-primary-teal/30"></span>
+              <span class="h-1.5 w-20 rounded-full bg-bright-aqua"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: CLIENT-FIT QUIZ -->
+    <section id="quiz" class="py-16 lg:py-24 bg-light-surface dark:bg-dark-surface-container-lowest border-t border-light-outline-variant/60 dark:border-dark-outline-variant">
+      <div class="max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+        <div class="text-center max-w-2xl mx-auto mb-10 reveal-item">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary dark:text-dark-on-surface mb-gutter-sm text-balance" data-design-text-token="headline-lg">
+            Let&#39;s Find the Right Support for Your Business
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Not sure what kind of assistance you need? Answer a few quick questions to discover where ClearCount can help.
+          </p>
+        </div>
+
+        <div class="reveal-item rounded-xl border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low p-gutter-lg sm:p-gutter-xl shadow-sm">
+          <!-- Progress Bar -->
+          <div id="quiz-progress-header" class="mb-gutter-lg">
+            <div class="flex items-center justify-between mb-gutter-xs">
+              <span id="quiz-step-label" class="font-mono text-mono-md text-light-secondary dark:text-dark-primary">Question 1 of 3</span>
+              <span id="quiz-percent-label" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">33%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container dark:bg-dark-surface-container overflow-hidden">
+              <div id="quiz-progress-bar" class="h-full w-1/3 rounded-full bg-primary-teal transition-all duration-surface-enter"></div>
+            </div>
+          </div>
+
+          <!-- Question Container -->
+          <div id="quiz-question-panel">
+            <h3 id="quiz-question-title" class="font-title text-title-lg text-light-primary dark:text-dark-on-surface mb-gutter-md">
+              What do you need help with most?
+            </h3>
+
+            <div id="quiz-options" role="radiogroup" aria-labelledby="quiz-question-title" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <!-- Options populated by JS -->
+            </div>
+
+            <p id="quiz-error" role="alert" hidden class="mt-gutter-md font-body text-body-sm text-light-error dark:text-dark-error">
+              Please select an option before continuing.
+            </p>
+
+            <div class="mt-gutter-lg pt-gutter-md border-t border-light-outline-variant/60 dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <button id="quiz-back-btn" type="button" disabled class="inline-flex items-center justify-center gap-gutter-xs rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-primary dark:text-dark-on-surface px-gutter-md py-2.5 font-label text-label-lg disabled:opacity-40 disabled:pointer-events-none hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container transition-colors duration-state-change">
+                <i data-lucide="arrow-left" class="w-4 h-4" aria-hidden="true"></i>
+                <span>Back</span>
+              </button>
+
+              <button id="quiz-next-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary px-gutter-lg py-2.5 font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-teal transition-opacity duration-state-change">
+                <span id="quiz-next-label">Next</span>
+                <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Quiz Result Panel -->
+          <div id="quiz-result-panel" hidden class="flex flex-col gap-gutter-md">
+            <div class="inline-flex items-center gap-2 self-start rounded-full bg-light-secondary-container dark:bg-dark-secondary-container px-3 py-1 font-label text-label-sm text-light-on-secondary-container dark:text-dark-on-secondary-container">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5" aria-hidden="true"></i>
+              <span>Recommended ClearCount Support</span>
+            </div>
+            <h3 id="quiz-result-title" class="font-headline text-headline-md text-light-primary dark:text-dark-on-surface"></h3>
+            <p id="quiz-result-summary" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty"></p>
+            <div class="rounded-lg bg-light-surface dark:bg-dark-surface-container p-gutter-md border border-light-outline-variant/70 dark:border-dark-outline-variant">
+              <p id="quiz-result-focus" class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface"></p>
+            </div>
+            <div class="pt-gutter-sm flex flex-wrap items-center gap-gutter-md">
+              <a href="#contact" id="quiz-discuss-cta" class="inline-flex items-center justify-center gap-gutter-xs rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary px-gutter-lg py-3 font-label text-label-lg hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-teal">
+                <span>Discuss Your Needs</span>
+                <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+              </a>
+              <button id="quiz-restart-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-primary dark:text-dark-on-surface px-gutter-md py-3 font-label text-label-lg hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container transition-colors duration-state-change">
+                <i data-lucide="rotate-ccw" class="w-4 h-4" aria-hidden="true"></i>
+                <span>Restart Quiz</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: CONTACT PANEL -->
+    <section id="contact" class="py-16 lg:py-24 bg-light-surface-container-lowest dark:bg-dark-surface border-t border-light-outline-variant/60 dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+        <div class="rounded-xl border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+          <!-- Left Contact Details -->
+          <div class="lg:col-span-5 bg-deep-navy text-pure-white p-gutter-lg sm:p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="inline-flex items-center gap-2 self-start rounded-full bg-dark-teal px-3 py-1 font-label text-label-sm text-bright-aqua">
+                Get in Touch
+              </span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-pure-white text-balance" data-design-text-token="headline-lg">
+                Let&#39;s Work Together!
+              </h2>
+              <p class="font-body text-body-md text-soft-cyan/90 text-pretty" data-design-text-token="body-md">
+                Partner with ClearCount for dependable virtual assistance and data solutions. Let&#39;s organize your workflow and make room for what matters most.
+              </p>
+            </div>
+
+            <div class="space-y-4">
+              <div class="flex items-center gap-3">
+                <span class="w-10 h-10 rounded-md bg-dark-teal flex items-center justify-center shrink-0">
+                  <i data-lucide="mail" class="w-5 h-5 text-bright-aqua" aria-hidden="true"></i>
+                </span>
+                <div>
+                  <span class="block font-label text-label-sm text-soft-cyan/80">Email</span>
+                  <a href="mailto:recla.leaflor.va@gmail.com" class="font-body text-body-md text-pure-white hover:text-bright-aqua transition-colors duration-state-change break-all">
+                    recla.leaflor.va@gmail.com
+                  </a>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <span class="w-10 h-10 rounded-md bg-dark-teal flex items-center justify-center shrink-0">
+                  <i data-lucide="building-2" class="w-5 h-5 text-bright-aqua" aria-hidden="true"></i>
+                </span>
+                <div>
+                  <span class="block font-label text-label-sm text-soft-cyan/80">Brand</span>
+                  <span class="font-body text-body-md text-pure-white">ClearCount</span>
+                </div>
+              </div>
+
+              <div class="pt-gutter-md border-t border-dark-teal flex items-start gap-2.5">
+                <i data-lucide="lock" class="w-4 h-4 text-bright-aqua mt-0.5 shrink-0" aria-hidden="true"></i>
+                <p class="font-body text-body-sm text-soft-cyan/90">
+                  Your information deserves care, accuracy, and confidentiality.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Contact Form (Front-End Demonstration Only) -->
+          <div class="lg:col-span-7 p-gutter-lg sm:p-gutter-xl">
+            <form id="contact-form" novalidate class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-primary dark:text-dark-on-surface" data-design-text-token="label-lg">Full Name</span>
+                  <input id="contact-name" name="fullName" type="text" required placeholder="Your full name" class="w-full rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/70 px-gutter-md py-3 font-body text-body-md focus:border-primary-teal focus:ring-2 focus:ring-primary-teal/30 focus:outline-none">
+                </label>
+
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-primary dark:text-dark-on-surface" data-design-text-token="label-lg">Email Address</span>
+                  <input id="contact-email" name="email" type="email" required inputmode="email" placeholder="you@company.com" class="w-full rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/70 px-gutter-md py-3 font-body text-body-md focus:border-primary-teal focus:ring-2 focus:ring-primary-teal/30 focus:outline-none">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-primary dark:text-dark-on-surface" data-design-text-token="label-lg">Service Needed</span>
+                <select id="contact-service" name="service" required class="w-full rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface px-gutter-md py-3 font-body text-body-md focus:border-primary-teal focus:ring-2 focus:ring-primary-teal/30 focus:outline-none">
+                  <option value>Select a service area</option>
+                  <option value="Data Management &amp; Analysis">Data Management &amp; Analysis</option>
+                  <option value="Administrative Support">Administrative Support</option>
+                  <option value="Document Handling">Document Handling</option>
+                  <option value="Other Virtual Assistant Tasks">Other Virtual Assistant Tasks</option>
+                  <option value="Combination of Services">Combination of Services</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-light-primary dark:text-dark-on-surface" data-design-text-token="label-lg">Message</span>
+                <textarea id="contact-message" name="message" rows="4" required placeholder="Tell me about the tasks or workflow you&#39;d like to organize..." class="w-full rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/70 px-gutter-md py-3 font-body text-body-md focus:border-primary-teal focus:ring-2 focus:ring-primary-teal/30 focus:outline-none"></textarea>
+              </label>
+
+              <p id="contact-error" role="alert" hidden class="font-body text-body-sm text-light-error dark:text-dark-error"></p>
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-gutter-xs">
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary px-gutter-xl py-3.5 font-label text-label-lg shadow-sm hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-teal transition-opacity duration-state-change">
+                  <span data-design-text-token="label-lg">Send Inquiry</span>
+                  <i data-lucide="send" class="w-4 h-4" aria-hidden="true"></i>
+                </button>
+                <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  Front-end prototype demo — no data is stored or transmitted.
+                </span>
+              </div>
+
+              <!-- Demo Confirmation Message -->
+              <div id="contact-confirmation" role="status" hidden class="mt-gutter-sm rounded-lg border border-primary-teal bg-light-secondary-container dark:bg-dark-secondary-container p-gutter-md flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-light-on-secondary-container dark:text-dark-primary mt-0.5 shrink-0" aria-hidden="true"></i>
+                <div>
+                  <p class="font-title text-title-md text-light-on-secondary-container dark:text-dark-on-secondary-container">Demo Submission Received</p>
+                  <p class="font-body text-body-sm text-light-on-secondary-container dark:text-dark-on-secondary-container mt-1">
+                    Thank you! This is an interactive front-end prototype, so no message was actually sent or stored. To reach ClearCount directly, please email <a href="mailto:recla.leaflor.va@gmail.com" class="underline font-semibold">recla.leaflor.va@gmail.com</a>.
+                  </p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 9: FOOTER -->
+  <footer class="bg-deep-navy text-pure-white border-t border-dark-teal">
+    <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-1">
+        <div class="flex items-center gap-2">
+          <span class="font-headline text-title-lg text-pure-white">ClearCount</span>
+          <span class="text-bright-aqua font-label text-label-sm">•</span>
+          <span class="font-body text-body-sm text-soft-cyan/90">Virtual Assistant &amp; Data Solutions</span>
+        </div>
+        <p class="font-label text-label-sm text-bright-aqua">Organize. Analyze. Grow.</p>
+      </div>
+
+      <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-gutter-md sm:gap-gutter-lg">
+        <a href="#home" class="font-label text-label-lg text-soft-cyan/90 hover:text-bright-aqua transition-colors duration-state-change">Home</a>
+        <a href="#about" class="font-label text-label-lg text-soft-cyan/90 hover:text-bright-aqua transition-colors duration-state-change">About</a>
+        <a href="#services" class="font-label text-label-lg text-soft-cyan/90 hover:text-bright-aqua transition-colors duration-state-change">Services</a>
+        <a href="#process" class="font-label text-label-lg text-soft-cyan/90 hover:text-bright-aqua transition-colors duration-state-change">Process</a>
+        <a href="#contact" class="font-label text-label-lg text-soft-cyan/90 hover:text-bright-aqua transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex flex-col md:items-end gap-1">
+        <a href="mailto:recla.leaflor.va@gmail.com" class="font-body text-body-sm text-pure-white hover:text-bright-aqua transition-colors duration-state-change">
+          recla.leaflor.va@gmail.com
+        </a>
+        <p class="font-body text-body-sm text-soft-cyan/75">© 2026 ClearCount. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+
+      // 1. Three-State Theme Toggle (Light -> Dark -> System)
+      const themeOrder = ['light', 'dark', 'system'];
+      let currentThemeMode = 'light';
+      const htmlEl = document.documentElement;
+      const themeToggleBtn = document.getElementById('theme-toggle');
+      const sunIcon = document.getElementById('theme-icon-sun');
+      const moonIcon = document.getElementById('theme-icon-moon');
+      const monitorIcon = document.getElementById('theme-icon-monitor');
+      const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
+
+      function applyTheme(mode) {
+        const useDark = mode === 'dark' || (mode === 'system' && mediaQuery.matches);
+        htmlEl.classList.toggle('dark', useDark);
+
+        sunIcon.classList.toggle('hidden', mode !== 'light');
+        moonIcon.classList.toggle('hidden', mode !== 'dark');
+        monitorIcon.classList.toggle('hidden', mode !== 'system');
+
+        const nextMode = themeOrder[(themeOrder.indexOf(mode) + 1) % themeOrder.length];
+        const labelMap = {
+          light: 'Theme: Light (Click to switch to Dark)',
+          dark: 'Theme: Dark (Click to switch to System)',
+          system: 'Theme: System (Click to switch to Light)'
+        };
+        themeToggleBtn.setAttribute('aria-label', labelMap[mode]);
+        themeToggleBtn.setAttribute('title', labelMap[mode]);
+        themeToggleBtn.dataset.themeNext = nextMode;
+      }
+
+      themeToggleBtn.addEventListener('click', () => {
+        currentThemeMode = themeOrder[(themeOrder.indexOf(currentThemeMode) + 1) % themeOrder.length];
+        applyTheme(currentThemeMode);
+      });
+
+      mediaQuery.addEventListener('change', () => {
+        if (currentThemeMode === 'system') {
+          applyTheme('system');
+        }
+      });
+
+      applyTheme(currentThemeMode);
+
+      // 2. Mobile Navigation Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-toggle');
+      const mobilePanel = document.getElementById('mobile-nav-panel');
+      const menuOpenIcon = document.getElementById('menu-icon-open');
+      const menuCloseIcon = document.getElementById('menu-icon-close');
+
+      function setMobileMenu(open) {
+        mobilePanel.hidden = !open;
+        mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        menuOpenIcon.classList.toggle('hidden', open);
+        menuCloseIcon.classList.toggle('hidden', !open);
+      }
+
+      mobileMenuBtn.addEventListener('click', () => {
+        setMobileMenu(mobilePanel.hidden);
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => setMobileMenu(false));
+      });
+
+      // 3. Smooth Section Anchor Focus (accessibility)
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener('click', () => {
+          const targetId = anchor.getAttribute('href').slice(1);
+          const targetEl = targetId ? document.getElementById(targetId) : null;
+          if (targetEl) {
+            targetEl.setAttribute('tabindex', '-1');
+          }
+        });
+      });
+
+      // 4. Client-Fit Quiz (3 questions, Back/Next, validation, recommendation, restart)
+      const quizData = [
+        {
+          question: 'What do you need help with most?',
+          options: [
+            { value: 'data', label: 'Data management and spreadsheets' },
+            { value: 'admin', label: 'Administrative tasks' },
+            { value: 'docs', label: 'Document organization' },
+            { value: 'combo', label: 'A combination of tasks' }
+          ]
+        },
+        {
+          question: 'What is your biggest challenge?',
+          options: [
+            { value: 'time', label: 'Too many tasks and not enough time' },
+            { value: 'disorganized', label: 'Disorganized files and information' },
+            { value: 'repetitive', label: 'Repetitive manual work' },
+            { value: 'tracking', label: 'Difficulty keeping track of daily operations' }
+          ]
+        },
+        {
+          question: 'What type of support are you looking for?',
+          options: [
+            { value: 'occasional', label: 'Occasional assistance' },
+            { value: 'ongoing', label: 'Regular ongoing support' },
+            { value: 'project', label: 'Project-based assistance' },
+            { value: 'unsure', label: 'Not sure yet' }
+          ]
+        }
+      ];
+
+      let quizStep = 0;
+      const quizAnswers = [null, null, null];
+
+      const stepLabel = document.getElementById('quiz-step-label');
+      const percentLabel = document.getElementById('quiz-percent-label');
+      const progressBar = document.getElementById('quiz-progress-bar');
+      const progressHeader = document.getElementById('quiz-progress-header');
+      const questionPanel = document.getElementById('quiz-question-panel');
+      const resultPanel = document.getElementById('quiz-result-panel');
+      const questionTitle = document.getElementById('quiz-question-title');
+      const optionsContainer = document.getElementById('quiz-options');
+      const quizError = document.getElementById('quiz-error');
+      const backBtn = document.getElementById('quiz-back-btn');
+      const nextBtn = document.getElementById('quiz-next-btn');
+      const nextLabel = document.getElementById('quiz-next-label');
+      const resultTitle = document.getElementById('quiz-result-title');
+      const resultSummary = document.getElementById('quiz-result-summary');
+      const resultFocus = document.getElementById('quiz-result-focus');
+      const restartBtn = document.getElementById('quiz-restart-btn');
+      const discussCta = document.getElementById('quiz-discuss-cta');
+      const contactServiceSelect = document.getElementById('contact-service');
+
+      function renderQuizStep() {
+        const current = quizData[quizStep];
+        const pct = Math.round(((quizStep + 1) / quizData.length) * 100);
+
+        stepLabel.textContent = `Question ${quizStep + 1} of ${quizData.length}`;
+        percentLabel.textContent = `${pct}%`;
+        progressBar.style.width = `${pct}%`;
+        questionTitle.textContent = current.question;
+        quizError.hidden = true;
+
+        backBtn.disabled = quizStep === 0;
+        nextLabel.textContent = quizStep === quizData.length - 1 ? 'See Recommendation' : 'Next';
+
+        optionsContainer.innerHTML = '';
+        current.options.forEach((opt) => {
+          const isSelected = quizAnswers[quizStep] === opt.value;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('role', 'radio');
+          btn.setAttribute('aria-checked', String(isSelected));
+          btn.className = isSelected
+            ? 'w-full text-left rounded-lg border-2 border-primary-teal bg-light-secondary-container dark:bg-dark-secondary-container p-gutter-md font-title text-title-md text-light-on-secondary-container dark:text-dark-on-secondary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-teal'
+            : 'w-full text-left rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container p-gutter-md font-title text-title-md text-light-on-surface dark:text-dark-on-surface hover:border-primary-teal transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-teal';
+          btn.textContent = opt.label;
+          btn.addEventListener('click', () => {
+            quizAnswers[quizStep] = opt.value;
+            quizError.hidden = true;
+            renderQuizStep();
+          });
+          optionsContainer.appendChild(btn);
+        });
+      }
+
+      function showQuizResult() {
+        const [need, challenge, cadence] = quizAnswers;
+        const serviceMap = {
+          data: {
+            title: 'Data Management & Analysis Support',
+            summary: 'ClearCount can clean, structure, and organize your spreadsheets and business records so your data is accurate and easy to review.',
+            selectValue: 'Data Management & Analysis'
+          },
+          admin: {
+            title: 'Administrative & Operations Support',
+            summary: 'ClearCount can handle email triage, calendar scheduling, and daily task coordination to free up your schedule.',
+            selectValue: 'Administrative Support'
+          },
+          docs: {
+            title: 'Document Handling & Digital Organization',
+            summary: 'ClearCount can build consistent folder hierarchies, encode records, and keep your digital documentation easy to locate.',
+            selectValue: 'Document Handling'
+          },
+          combo: {
+            title: 'Integrated Virtual Assistant & Data Support',
+            summary: 'A balanced mix of administrative coordination, document organization, and spreadsheet management tailored to your daily workflow.',
+            selectValue: 'Combination of Services'
+          }
+        };
+
+        const cadenceMap = {
+          occasional: 'Starting with occasional, on-demand support is a practical way to clear immediate backlogs.',
+          ongoing: 'Regular ongoing support will keep your inbox, files, and spreadsheets consistently organized week to week.',
+          project: 'A focused project-based engagement works well to clean up records and establish repeatable workflows.',
+          unsure: 'We can start with a brief discovery chat to map out the right pace and priorities for your business.'
+        };
+
+        const rec = serviceMap[need] || serviceMap.combo;
+        resultTitle.textContent = rec.title;
+        resultSummary.textContent = rec.summary;
+        resultFocus.textContent = `Suggested cadence: ${cadenceMap[cadence] || cadenceMap.unsure}`;
+
+        if (contactServiceSelect) {
+          contactServiceSelect.value = rec.selectValue;
+        }
+
+        progressHeader.hidden = true;
+        questionPanel.hidden = true;
+        resultPanel.hidden = false;
+      }
+
+      backBtn.addEventListener('click', () => {
+        if (quizStep > 0) {
+          quizStep -= 1;
+          renderQuizStep();
+        }
+      });
+
+      nextBtn.addEventListener('click', () => {
+        if (!quizAnswers[quizStep]) {
+          quizError.hidden = false;
+          return;
+        }
+        if (quizStep < quizData.length - 1) {
+          quizStep += 1;
+          renderQuizStep();
+        } else {
+          showQuizResult();
+        }
+      });
+
+      restartBtn.addEventListener('click', () => {
+        quizStep = 0;
+        quizAnswers[0] = null;
+        quizAnswers[1] = null;
+        quizAnswers[2] = null;
+        progressHeader.hidden = false;
+        resultPanel.hidden = true;
+        questionPanel.hidden = false;
+        renderQuizStep();
+      });
+
+      renderQuizStep();
+
+      // 5. Contact Form Front-End Validation & Demo Confirmation (no storage/transmission)
+      const contactForm = document.getElementById('contact-form');
+      const contactError = document.getElementById('contact-error');
+      const contactConfirmation = document.getElementById('contact-confirmation');
+
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        contactError.hidden = true;
+        contactConfirmation.hidden = true;
+
+        const nameVal = document.getElementById('contact-name').value.trim();
+        const emailVal = document.getElementById('contact-email').value.trim();
+        const serviceVal = document.getElementById('contact-service').value.trim();
+        const messageVal = document.getElementById('contact-message').value.trim();
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!nameVal || !emailVal || !serviceVal || !messageVal) {
+          contactError.textContent = 'Please complete all required fields before submitting.';
+          contactError.hidden = false;
+          return;
+        }
+
+        if (!emailPattern.test(emailVal)) {
+          contactError.textContent = 'Please enter a valid email address.';
+          contactError.hidden = false;
+          return;
+        }
+
+        contactConfirmation.hidden = false;
+        contactForm.reset();
+      });
+    });
+  </script>
+
+
+</body></html>
